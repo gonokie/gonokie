@@ -46,7 +46,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <text x="28" y="104" class="reveal " style="animation-delay:0.20s" xml:space="preserve"><tspan class="name">gonokie</tspan></text>
 <text x="28" y="144" class="reveal " style="animation-delay:0.32s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="strong">punith reddy</tspan><tspan class="muted">  ·  research engineer · dublin</tspan></text>
 <text x="28" y="170" class="reveal " style="animation-delay:0.44s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="accent">systems · ai tooling · open-source infrastructure</tspan></text>
-<text x="28" y="214" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">14</tspan><tspan class="muted"> repos in 90 days</tspan></text>
+<text x="28" y="214" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">13</tspan><tspan class="muted"> repos in 90 days</tspan></text>
 <text x="28" y="240" class="reveal " style="animation-delay:0.68s" xml:space="preserve"><tspan class="label">uptime          </tspan><tspan class="n4">5y 3m</tspan><tspan class="muted"> on github</tspan></text>
 <text x="28" y="286" class="reveal " style="animation-delay:0.80s" xml:space="preserve"><tspan class="label">activity</tspan></text>
 <rect x="172" y="260" width="18" height="30" rx="3" class="bar-bg"/>
@@ -73,7 +73,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <rect x="412" y="284" width="18" height="6" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.42s"/>
 <rect x="436" y="260" width="18" height="30" rx="3" class="bar-bg"/>
 <rect x="436" y="263" width="18" height="27" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.47s"/>
-<text x="470" y="286" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">347</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
+<text x="470" y="286" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">348</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
 <text x="28" y="324" class="reveal " style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">rust</tspan></text>
 <rect x="172" y="313" width="420" height="12" rx="6" class="bar-bg"/>
 <rect x="172" y="313" width="194" height="12" rx="6" fill="#b4befe" class="grow-x" style="animation-delay:1.46s"/>
