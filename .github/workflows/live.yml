@@ -5,7 +5,7 @@ on:
     - cron: "*/30 * * * *"
   push:
     branches: ["main"]
-    paths: [".github/workflows/live.yml", "scripts/live.py"]
+    paths: [".github/workflows/live.yml", "scripts/**"]
   workflow_dispatch:
 
 permissions:

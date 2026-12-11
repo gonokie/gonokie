@@ -1,10 +1,6 @@
+<img src="./assets/terminal.svg" alt="punith reddy · research engineer · dublin" width="100%">
+
 <pre>
-┌─┐┌─┐┌┐┌┌─┐┬┌─┬┌─┐
-│ ┬│ │││││ │├┴┐│├┤
-└─┘└─┘┘└┘└─┘┴ ┴┴└─┘
-<b>punith reddy</b>
-research engineer · dublin
-systems, ai tooling, open-source infrastructure
 <!-- live:start -->
 <b>── now </b>─────────────────────────────────────────────────────────────────
 <a href="https://github.com/astral-sh/ruff/pull/31780">astral-sh/ruff#31780</a>  [ty] Report deprecated descriptor `__get__` overloads…
@@ -17,16 +13,6 @@ systems, ai tooling, open-source infrastructure
 ● open    <a href="https://github.com/astral-sh/uv/pull/23705">astral-sh/uv#23705</a>    Canonicalize installation executable paths …
 ● open    <a href="https://github.com/prefix-dev/pixi/pull/7699">prefix-dev/pixi#7699</a>  fix(pixi-build-python): map PEP 440 ==X.* p…
 
-<b>── stats </b>───────────────────────────────────────────────────────────────
-28 prs opened · 3 merged · 13 repos in 90 days
-activity   ▁▃▄▂▄▇█▄▂▂▂▇  345 contributions in 12 weeks
-uptime     5y 3m on github
-
-rust       ███████████░░░░░░░░░░░░░ 6
-python     ██████░░░░░░░░░░░░░░░░░░ 3
-typescript ████░░░░░░░░░░░░░░░░░░░░ 2
-go         ████░░░░░░░░░░░░░░░░░░░░ 2
-
 <b>── activity </b>────────────────────────────────────────────────────────────
 12-11 19:25  opened pr     <a href="https://github.com/astral-sh/ruff/pull/31780">astral-sh/ruff#31780</a>
 12-11 18:47  commented     <a href="https://github.com/prefix-dev/pixi/issues/7513">prefix-dev/pixi#7513</a>
@@ -35,7 +21,7 @@ go         ████░░░░░░░░░░░░░░░░░░░
 12-11 12:46  pushed        gonokie/gpui:gpui-clamp-scroll-offset-on-w…
 12-11 12:12  pushed        gonokie/omlx:fix/thinking-budget-whitespac…
 
-updated 2026-12-11 19:41 utc
+updated 2026-12-11 19:43 utc
 <!-- live:end -->
 </pre>
 

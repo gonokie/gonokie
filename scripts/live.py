@@ -1,8 +1,9 @@
-"""Rewrite the live section of README.md from public GitHub data.
+"""Rewrite the live parts of the profile from public GitHub data.
 
-Run with GH_TOKEN set. Only the text between the live markers changes, and the
-"updated" line is only refreshed when the rest of the section changes, so a run
-with no new activity leaves the file untouched.
+Run with GH_TOKEN set. This draws the stats card (assets/terminal.svg) and
+rewrites the text between the live markers in README.md. The "updated" line is
+only refreshed when the rest of the section changes, so a run with no new
+activity leaves both files untouched.
 """
 
 import datetime as dt
@@ -14,8 +15,17 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 
+from card import render_card
+
 USER = "gonokie"
 README = "README.md"
+CARD = "assets/terminal.svg"
+BIO = {
+    "user": USER,
+    "name": "punith reddy",
+    "role": "research engineer · dublin",
+    "focus": "systems · ai tooling · open-source infrastructure",
+}
 START = "<!-- live:start -->"
 END = "<!-- live:end -->"
 API = "https://api.github.com"
@@ -130,25 +140,7 @@ def now_line(prs):
     return f"{link(newest['html_url'], ref)}  {title}"
 
 
-SPARKS = "▁▂▃▄▅▆▇█"
 WEEKS = 12
-BAR_WIDTH = 24
-
-
-def sparkline(counts):
-    """Draw counts as block characters scaled to the largest, with a dot for zero."""
-    peak = max(counts, default=0)
-    if peak == 0:
-        return "·" * len(counts)
-    return "".join(
-        SPARKS[round(count / peak * (len(SPARKS) - 1))] if count else "·"
-        for count in counts
-    )
-
-
-def bar(value, total):
-    filled = round(value / total * BAR_WIDTH) if total else 0
-    return "█" * filled + "░" * (BAR_WIDTH - filled)
 
 
 def uptime(today):
@@ -157,35 +149,24 @@ def uptime(today):
     return f"{months // 12}y {months % 12}m"
 
 
-def stats_line(today):
+def collect_stats(today):
     month_start = today.replace(day=1).isoformat()
     since = (today - dt.timedelta(days=90)).isoformat()
-    merged = search_prs(f"is:merged merged:>={month_start}", per_page=1)["total_count"]
-    opened = search_prs(f"created:>={month_start}", per_page=1)["total_count"]
     recent = search_prs(f"created:>={since}")["items"]
     repos = sorted({repo_of(item) for item in recent})
-    weekly = weekly_contributions()
-
     languages = Counter()
     for repo in repos:
         language = get(f"/repos/{repo}").get("language")
         if language:
-            languages[language] += 1
-    total = sum(languages.values())
-    language_lines = [
-        f"{name.lower():<11}{bar(count, total)} {count}"
-        for name, count in languages.most_common(4)
-    ]
-
-    return "\n".join(
-        [
-            f"{opened} prs opened · {merged} merged · {len(repos)} repos in 90 days",
-            f"{'activity':<11}{sparkline(weekly)}  {sum(weekly)} contributions in {WEEKS} weeks",
-            f"{'uptime':<11}{uptime(today)} on github",
-            "",
-            *language_lines,
-        ]
-    )
+            languages[language.lower()] += 1
+    return {
+        "opened": search_prs(f"created:>={month_start}", per_page=1)["total_count"],
+        "merged": search_prs(f"is:merged merged:>={month_start}", per_page=1)["total_count"],
+        "repos": len(repos),
+        "weekly": weekly_contributions(),
+        "uptime": uptime(today),
+        "languages": languages.most_common(4),
+    }
 
 
 def describe(event):
@@ -245,20 +226,34 @@ def section(title, body):
     return f"<b>── {title} </b>{'─' * (RULE_WIDTH - len(title) - 4)}\n{body}"
 
 
-def render(today):
+def render():
     prs = search_prs("", per_page=30)["items"]
     return "\n\n".join(
         [
             section("now", now_line(prs)),
             section("pull requests", "\n".join(pr_lines(prs[:PR_LIMIT]))),
-            section("stats", stats_line(today)),
             section("activity", "\n".join(activity_lines())),
         ]
     )
 
 
+def write_card(today):
+    svg = render_card(collect_stats(today), BIO)
+    try:
+        with open(CARD, encoding="utf-8") as file:
+            if file.read() == svg:
+                return
+    except FileNotFoundError:
+        pass
+    os.makedirs(os.path.dirname(CARD), exist_ok=True)
+    with open(CARD, "w", encoding="utf-8") as file:
+        file.write(svg)
+    print("card updated")
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
+    write_card(now.date())
     with open(README, encoding="utf-8") as file:
         readme = file.read()
     pattern = re.compile(re.escape(START) + r"\n?(.*?)\n?" + re.escape(END), re.DOTALL)
@@ -266,7 +261,7 @@ def main():
     if match is None:
         raise SystemExit(f"{README} is missing the {START} / {END} markers")
 
-    rendered = render(now.date())
+    rendered = render()
     current = re.sub(r"\n\nupdated .*? utc$", "", match.group(1))
     if rendered == current:
         print("no changes")
