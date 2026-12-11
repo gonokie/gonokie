@@ -1,0 +1,32 @@
+name: Live README
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    branches: ["main"]
+    paths: [".github/workflows/live.yml", "scripts/live.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-readme
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Update the live section
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/live.py
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898276+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update live README"
+          git push

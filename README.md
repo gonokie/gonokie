@@ -1,11 +1,33 @@
-### Punith Reddy
+<pre>
+<b>punith reddy</b>
+research engineer · dublin
+systems, ai tooling, open-source infrastructure
+<!-- live:start -->
+<b>── now </b>─────────────────────────────────────────────────────────────────
+<a href="https://github.com/astral-sh/ruff/pull/31780">astral-sh/ruff#31780</a>  [ty] Report deprecated descriptor `__get__` overloads…
 
-Research Engineer based in Dublin, working on systems, AI tooling, and open-source infrastructure.
+<b>── pull requests </b>───────────────────────────────────────────────────────
+● open    <a href="https://github.com/astral-sh/ruff/pull/31780">astral-sh/ruff#31780</a>  [ty] Report deprecated descriptor `__get__`…
+● open    <a href="https://github.com/astral-sh/ruff/pull/31777">astral-sh/ruff#31777</a>  [ty] Report subclass methods that redeclare…
+✖ closed  <a href="https://github.com/astral-sh/ruff/pull/31772">astral-sh/ruff#31772</a>  Allow module-level `__reduce_ex__` in `dund…
+● open    <a href="https://github.com/astral-sh/ruff/pull/31775">astral-sh/ruff#31775</a>  [ty] Narrow out gradual tuples fully matche…
+● open    <a href="https://github.com/astral-sh/uv/pull/23705">astral-sh/uv#23705</a>    Canonicalize installation executable paths …
+● open    <a href="https://github.com/prefix-dev/pixi/pull/7699">prefix-dev/pixi#7699</a>  fix(pixi-build-python): map PEP 440 ==X.* p…
 
-<p>
-  <a href="https://gonokie.dev"><img src="./assets/icons/web.svg" width="14" height="14" alt="" /> gonokie.dev</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/gonokie"><img src="./assets/icons/linkedin.svg" width="14" height="14" alt="" /> LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:punith.p@icloud.com"><img src="./assets/icons/mail.svg" width="14" height="14" alt="" /> Email</a>
-</p>
+<b>── this month </b>──────────────────────────────────────────────────────────
+28 prs opened · 3 merged · 14 repos in 90 days
+rust, python, typescript, go
 
-![Metrics](./github-metrics.svg)
+<b>── activity </b>────────────────────────────────────────────────────────────
+12-11 19:25  opened pr     <a href="https://github.com/astral-sh/ruff/pull/31780">astral-sh/ruff#31780</a>
+12-11 18:47  commented     <a href="https://github.com/prefix-dev/pixi/issues/7513">prefix-dev/pixi#7513</a>
+12-11 18:39  commented     <a href="https://github.com/prefix-dev/pixi/issues/7170">prefix-dev/pixi#7170</a>
+12-11 17:17  opened pr     <a href="https://github.com/astral-sh/ruff/pull/31777">astral-sh/ruff#31777</a>
+12-11 12:46  pushed        gonokie/gpui:gpui-clamp-scroll-offset-on-w…
+12-11 12:12  pushed        gonokie/omlx:fix/thinking-budget-whitespac…
+
+updated 2026-12-11 19:38 utc
+<!-- live:end -->
+</pre>
+
+[gonokie.dev](https://gonokie.dev) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/gonokie) &nbsp;·&nbsp; [email](mailto:punith.p@icloud.com)
