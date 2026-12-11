@@ -44,8 +44,17 @@ CONNECT = (
 )
 
 
+SEGMENT = re.compile(r"[\w.-]+")
+
+
 def get(path, **params):
-    url = f"{API}{path}"
+    """GET an API path. Paths are built from values in earlier API answers, such
+    as repository names, so each segment must be a plain name: anything that
+    could step to another endpoint ("..", "?", "%2F") is refused."""
+    segments = path.strip("/").split("/")
+    if not all(SEGMENT.fullmatch(part) and part not in (".", "..") for part in segments):
+        raise ValueError(f"unexpected API path: {path!r}")
+    url = API + "/" + "/".join(urllib.parse.quote(part, safe="") for part in segments)
     if params:
         url += "?" + urllib.parse.urlencode(params)
     request = urllib.request.Request(
@@ -323,7 +332,9 @@ def main():
         raise SystemExit(f"{README} is missing the {START} / {END} markers")
 
     rendered = render()
-    current = re.sub(r"\n\n[^\n]* updated .*? utc ──$", "", match.group(1))
+    # The section without its footer ("── updated … utc ──"), to compare with a fresh render.
+    head, gap, last = match.group(1).rpartition("\n\n")
+    current = head if gap and " updated " in last and last.endswith(" utc ──") else match.group(1)
     if rendered == current:
         print("no changes")
         return
