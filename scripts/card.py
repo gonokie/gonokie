@@ -14,39 +14,50 @@ PAD = 28
 LINE = 26
 FONT = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
 
-# GitHub's linguist colours, so the bars match the language dots elsewhere on GitHub.
-LANGUAGE_COLORS = {
-    "rust": "#dea584",
-    "python": "#3572a5",
-    "typescript": "#3178c6",
-    "javascript": "#f1e05a",
-    "go": "#00add8",
-    "c++": "#f34b7d",
-    "c": "#555555",
-    "shell": "#89e051",
+# Colours sampled from the profile picture: its background is Catppuccin Mocha's
+# base (#1e1e2e) and its hair is a slate indigo, so the highlights come from the
+# same palette.
+PALETTE = {
+    "base": "#1e1e2e",
+    "frame": "#383e60",
+    "track": "#2a2c44",
+    "hair": "#474d6e",
+    "text": "#cdd6f4",
+    "skin": "#d3d5dc",
+    "muted": "#7f849c",
+    "lavender": "#b4befe",
+    "periwinkle": "#9aa3d6",
+    "blue": "#89b4fa",
+    "mauve": "#cba6f7",
+    "pink": "#f5c2e7",
+    "rosewater": "#f5e0dc",
 }
 
+# Language bars take successive palette colours rather than GitHub's own, which
+# would clash with the card.
+LANGUAGE_RAMP = ["lavender", "blue", "mauve", "pink", "periwinkle", "rosewater"]
+
 STYLE = """
-.bg { fill: #0d1117; stroke: #30363d; }
-.bar-bg { fill: #161b22; }
-text { font-family: FONT; font-size: 15px; fill: #c9d1d9; }
-.title { font-size: 13px; fill: #8b949e; }
+.bg { fill: BASE; stroke: FRAME; }
+.bar-bg { fill: TRACK; }
+text { font-family: FONT; font-size: 15px; fill: TEXT; }
+.title { font-size: 13px; fill: MUTED; }
 .name { font-size: 44px; font-weight: 800; letter-spacing: 2px; fill: url(#grad); }
-.prompt { fill: #3fb950; font-weight: 700; }
-.strong { fill: #f0f6fc; font-weight: 700; }
-.muted { fill: #8b949e; }
-.accent { fill: #79c0ff; }
-.label { fill: #8b949e; }
-.n1 { fill: #f2cc60; font-weight: 700; }
-.n2 { fill: #3fb950; font-weight: 700; }
-.n3 { fill: #d2a8ff; font-weight: 700; }
-.n4 { fill: #ff7b72; font-weight: 700; }
+.prompt { fill: PINK; font-weight: 700; }
+.strong { fill: SKIN; font-weight: 700; }
+.muted { fill: MUTED; }
+.accent { fill: LAVENDER; }
+.label { fill: MUTED; }
+.n1 { fill: PINK; font-weight: 700; }
+.n2 { fill: LAVENDER; font-weight: 700; }
+.n3 { fill: BLUE; font-weight: 700; }
+.n4 { fill: MAUVE; font-weight: 700; }
 .reveal { animation: reveal 0.5s ease-out backwards; }
 .grow-x { transform-box: fill-box; transform-origin: left;
           animation: grow-x 0.9s cubic-bezier(.2,.8,.2,1) backwards; }
 .grow-y { transform-box: fill-box; transform-origin: bottom;
           animation: grow-y 0.7s cubic-bezier(.2,.8,.2,1) backwards; }
-.cursor { animation: blink 1.1s steps(1) infinite; fill: #3fb950; }
+.cursor { animation: blink 1.1s steps(1) infinite; fill: PINK; }
 @keyframes reveal { from { opacity: 0; transform: translateY(4px); } }
 @keyframes grow-x { from { transform: scaleX(0); } }
 @keyframes grow-y { from { transform: scaleY(0); } }
@@ -55,7 +66,10 @@ text { font-family: FONT; font-size: 15px; fill: #c9d1d9; }
   .reveal, .grow-x, .grow-y { animation: none; }
   .cursor { animation: none; }
 }
-""".replace("FONT", FONT)
+"""
+for _name, _color in PALETTE.items():
+    STYLE = STYLE.replace(_name.upper(), _color)
+STYLE = STYLE.replace("FONT", FONT)
 
 
 class Card:
@@ -87,10 +101,10 @@ def render_card(stats, bio):
     add = card.parts.append
 
     # Window chrome: traffic lights and a title.
-    for i, color in enumerate(("#ff5f56", "#ffbd2e", "#27c93f")):
+    for i, color in enumerate(("#f38ba8", "#f9e2af", "#a6e3a1")):
         add(f'<circle cx="{PAD + i * 20}" cy="22" r="6" fill="{color}"/>')
     add(f'<text x="{WIDTH / 2}" y="27" text-anchor="middle" class="title">{escape(bio["user"])}@github: ~</text>')
-    add(f'<line x1="1" y1="44" x2="{WIDTH - 1}" y2="44" stroke="#30363d"/>')
+    add(f'<line x1="1" y1="44" x2="{WIDTH - 1}" y2="44" stroke="{PALETTE["frame"]}"/>')
 
     card.y = 104
     card.text(PAD, [("name", bio["user"])])
@@ -137,8 +151,8 @@ def render_card(stats, bio):
     languages = stats["languages"]
     total = sum(count for _, count in languages) or 1
     bar_width = 420
-    for name, count in languages:
-        color = LANGUAGE_COLORS.get(name, "#8b949e")
+    for index, (name, count) in enumerate(languages):
+        color = PALETTE[LANGUAGE_RAMP[index % len(LANGUAGE_RAMP)]]
         card.text(PAD, [("label", name)])
         x = PAD + 144
         add(f'<rect x="{x}" y="{card.y - 11}" width="{bar_width}" height="12" rx="6" class="bar-bg"/>')
@@ -158,10 +172,10 @@ def render_card(stats, bio):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" role="img" aria-label="{escape(bio['name'])} · {escape(bio['role'])}">
 <defs>
 <linearGradient id="grad" x1="0" x2="1" y1="0" y2="0">
-<stop offset="0" stop-color="#79c0ff"/><stop offset="0.5" stop-color="#d2a8ff"/><stop offset="1" stop-color="#ff7b72"/>
+<stop offset="0" stop-color="{PALETTE['periwinkle']}"/><stop offset="0.5" stop-color="{PALETTE['lavender']}"/><stop offset="1" stop-color="{PALETTE['pink']}"/>
 </linearGradient>
 <linearGradient id="spark" x1="0" x2="0" y1="1" y2="0">
-<stop offset="0" stop-color="#238636"/><stop offset="1" stop-color="#56d364"/>
+<stop offset="0" stop-color="{PALETTE['hair']}"/><stop offset="1" stop-color="{PALETTE['lavender']}"/>
 </linearGradient>
 </defs>
 <style>{STYLE}</style>

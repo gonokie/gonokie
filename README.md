@@ -23,6 +23,7 @@
 
 updated 2026-12-11 19:43 utc
 <!-- live:end -->
-</pre>
 
-[gonokie.dev](https://gonokie.dev) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/gonokie) &nbsp;·&nbsp; [email](mailto:punith.p@icloud.com)
+<b>── elsewhere </b>───────────────────────────────────────────────────────────
+<a href="https://gonokie.dev">gonokie.dev</a>  ·  <a href="https://www.linkedin.com/in/gonokie">linkedin</a>  ·  <a href="mailto:punith.p@icloud.com">email</a>
+</pre>
