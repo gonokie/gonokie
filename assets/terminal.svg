@@ -60,9 +60,9 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <rect x="240" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="240" y="242" width="16" height="10" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.12s"/>
 <rect x="261" y="226" width="16" height="26" rx="3" class="bar-bg"/>
-<rect x="261" y="233" width="16" height="19" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.17s"/>
+<rect x="261" y="234" width="16" height="18" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.17s"/>
 <rect x="282" y="226" width="16" height="26" rx="3" class="bar-bg"/>
-<rect x="282" y="228" width="16" height="24" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.22s"/>
+<rect x="282" y="229" width="16" height="23" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.22s"/>
 <rect x="303" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="303" y="243" width="16" height="9" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.27s"/>
 <rect x="324" y="226" width="16" height="26" rx="3" class="bar-bg"/>
@@ -73,7 +73,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <rect x="366" y="247" width="16" height="5" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.42s"/>
 <rect x="387" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="387" y="226" width="16" height="26" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.47s"/>
-<text x="418" y="248" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">362</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
+<text x="418" y="248" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">363</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
 <text x="26" y="281" class="reveal " style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">rust</tspan></text>
 <rect x="156" y="271" width="460" height="10" rx="5" class="bar-bg"/>
 <rect x="156" y="271" width="212" height="10" rx="5" fill="#b4befe" class="grow-x" style="animation-delay:1.46s"/>
