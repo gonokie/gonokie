@@ -46,7 +46,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <text x="26" y="92" class="reveal " style="animation-delay:0.20s" xml:space="preserve"><tspan class="name">gonokie</tspan></text>
 <text x="26" y="126" class="reveal " style="animation-delay:0.32s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="strong">punith reddy</tspan><tspan class="muted">  ·  research engineer · dublin</tspan></text>
 <text x="26" y="149" class="reveal " style="animation-delay:0.44s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="accent">systems · ai tooling · open-source infrastructure</tspan></text>
-<text x="26" y="186" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">13</tspan><tspan class="muted"> repos in 90 days</tspan></text>
+<text x="26" y="186" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">29</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">14</tspan><tspan class="muted"> repos in 90 days</tspan></text>
 <text x="26" y="209" class="reveal " style="animation-delay:0.68s" xml:space="preserve"><tspan class="label">uptime          </tspan><tspan class="n4">5y 3m</tspan><tspan class="muted"> on github</tspan></text>
 <text x="26" y="248" class="reveal " style="animation-delay:0.80s" xml:space="preserve"><tspan class="label">activity</tspan></text>
 <rect x="156" y="226" width="16" height="26" rx="3" class="bar-bg"/>
@@ -58,11 +58,11 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <rect x="219" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="219" y="250" width="16" height="2" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.07s"/>
 <rect x="240" y="226" width="16" height="26" rx="3" class="bar-bg"/>
-<rect x="240" y="242" width="16" height="10" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.12s"/>
+<rect x="240" y="243" width="16" height="9" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.12s"/>
 <rect x="261" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="261" y="235" width="16" height="17" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.17s"/>
 <rect x="282" y="226" width="16" height="26" rx="3" class="bar-bg"/>
-<rect x="282" y="230" width="16" height="22" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.22s"/>
+<rect x="282" y="231" width="16" height="21" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.22s"/>
 <rect x="303" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="303" y="244" width="16" height="8" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.27s"/>
 <rect x="324" y="226" width="16" height="26" rx="3" class="bar-bg"/>
@@ -73,22 +73,22 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <rect x="366" y="248" width="16" height="4" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.42s"/>
 <rect x="387" y="226" width="16" height="26" rx="3" class="bar-bg"/>
 <rect x="387" y="226" width="16" height="26" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.47s"/>
-<text x="418" y="248" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">369</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
+<text x="418" y="248" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">370</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
 <text x="26" y="281" class="reveal " style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">rust</tspan></text>
 <rect x="156" y="271" width="460" height="10" rx="5" class="bar-bg"/>
-<rect x="156" y="271" width="212" height="10" rx="5" fill="#b4befe" class="grow-x" style="animation-delay:1.46s"/>
+<rect x="156" y="271" width="197" height="10" rx="5" fill="#b4befe" class="grow-x" style="animation-delay:1.46s"/>
 <text x="630" y="281" class="reveal " style="animation-delay:1.56s" xml:space="preserve"><tspan class="muted">6 repos</tspan></text>
-<text x="26" y="304" class="reveal " style="animation-delay:1.68s" xml:space="preserve"><tspan class="label">python</tspan></text>
+<text x="26" y="304" class="reveal " style="animation-delay:1.68s" xml:space="preserve"><tspan class="label">go</tspan></text>
 <rect x="156" y="294" width="460" height="10" rx="5" class="bar-bg"/>
-<rect x="156" y="294" width="106" height="10" rx="5" fill="#89b4fa" class="grow-x" style="animation-delay:1.80s"/>
+<rect x="156" y="294" width="99" height="10" rx="5" fill="#89b4fa" class="grow-x" style="animation-delay:1.80s"/>
 <text x="630" y="304" class="reveal " style="animation-delay:1.90s" xml:space="preserve"><tspan class="muted">3 repos</tspan></text>
-<text x="26" y="327" class="reveal " style="animation-delay:2.02s" xml:space="preserve"><tspan class="label">typescript</tspan></text>
+<text x="26" y="327" class="reveal " style="animation-delay:2.02s" xml:space="preserve"><tspan class="label">python</tspan></text>
 <rect x="156" y="317" width="460" height="10" rx="5" class="bar-bg"/>
-<rect x="156" y="317" width="71" height="10" rx="5" fill="#cba6f7" class="grow-x" style="animation-delay:2.14s"/>
-<text x="630" y="327" class="reveal " style="animation-delay:2.24s" xml:space="preserve"><tspan class="muted">2 repos</tspan></text>
-<text x="26" y="350" class="reveal " style="animation-delay:2.36s" xml:space="preserve"><tspan class="label">go</tspan></text>
+<rect x="156" y="317" width="99" height="10" rx="5" fill="#cba6f7" class="grow-x" style="animation-delay:2.14s"/>
+<text x="630" y="327" class="reveal " style="animation-delay:2.24s" xml:space="preserve"><tspan class="muted">3 repos</tspan></text>
+<text x="26" y="350" class="reveal " style="animation-delay:2.36s" xml:space="preserve"><tspan class="label">typescript</tspan></text>
 <rect x="156" y="340" width="460" height="10" rx="5" class="bar-bg"/>
-<rect x="156" y="340" width="71" height="10" rx="5" fill="#f5c2e7" class="grow-x" style="animation-delay:2.48s"/>
+<rect x="156" y="340" width="66" height="10" rx="5" fill="#f5c2e7" class="grow-x" style="animation-delay:2.48s"/>
 <text x="630" y="350" class="reveal " style="animation-delay:2.58s" xml:space="preserve"><tspan class="muted">2 repos</tspan></text>
 <text x="26" y="377" class="reveal " style="animation-delay:2.70s" xml:space="preserve"><tspan class="prompt">❯ </tspan></text>
 <rect x="44" y="364" width="8" height="16" class="cursor"/>
