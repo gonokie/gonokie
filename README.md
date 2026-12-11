@@ -15,7 +15,7 @@ systems, ai tooling, open-source infrastructure
 ● open    <a href="https://github.com/prefix-dev/pixi/pull/7699">prefix-dev/pixi#7699</a>  fix(pixi-build-python): map PEP 440 ==X.* p…
 
 <b>── this month </b>──────────────────────────────────────────────────────────
-28 prs opened · 3 merged · 14 repos in 90 days
+28 prs opened · 3 merged · 13 repos in 90 days
 rust, python, typescript, go
 
 <b>── activity </b>────────────────────────────────────────────────────────────
