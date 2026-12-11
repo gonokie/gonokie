@@ -42,6 +42,39 @@ def get(path, **params):
         return json.load(response)
 
 
+def graphql(query, **variables):
+    request = urllib.request.Request(
+        f"{API}/graphql",
+        data=json.dumps({"query": query, "variables": variables}).encode(),
+        headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}"},
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)["data"]
+
+
+def weekly_contributions():
+    """Public contributions per week for the last WEEKS weeks, oldest first."""
+    data = graphql(
+        """
+        query($login: String!) {
+          user(login: $login) {
+            contributionsCollection {
+              contributionCalendar {
+                weeks { contributionDays { contributionCount } }
+              }
+            }
+          }
+        }
+        """,
+        login=USER,
+    )
+    weeks = data["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    return [
+        sum(day["contributionCount"] for day in week["contributionDays"])
+        for week in weeks[-WEEKS:]
+    ]
+
+
 def search_prs(query, per_page=100):
     return get(
         "/search/issues",
@@ -97,6 +130,33 @@ def now_line(prs):
     return f"{link(newest['html_url'], ref)}  {title}"
 
 
+SPARKS = "▁▂▃▄▅▆▇█"
+WEEKS = 12
+BAR_WIDTH = 24
+
+
+def sparkline(counts):
+    """Draw counts as block characters scaled to the largest, with a dot for zero."""
+    peak = max(counts, default=0)
+    if peak == 0:
+        return "·" * len(counts)
+    return "".join(
+        SPARKS[round(count / peak * (len(SPARKS) - 1))] if count else "·"
+        for count in counts
+    )
+
+
+def bar(value, total):
+    filled = round(value / total * BAR_WIDTH) if total else 0
+    return "█" * filled + "░" * (BAR_WIDTH - filled)
+
+
+def uptime(today):
+    created = dt.date.fromisoformat(get(f"/users/{USER}")["created_at"][:10])
+    months = (today.year - created.year) * 12 + today.month - created.month
+    return f"{months // 12}y {months % 12}m"
+
+
 def stats_line(today):
     month_start = today.replace(day=1).isoformat()
     since = (today - dt.timedelta(days=90)).isoformat()
@@ -104,15 +164,27 @@ def stats_line(today):
     opened = search_prs(f"created:>={month_start}", per_page=1)["total_count"]
     recent = search_prs(f"created:>={since}")["items"]
     repos = sorted({repo_of(item) for item in recent})
+    weekly = weekly_contributions()
+
     languages = Counter()
     for repo in repos:
         language = get(f"/repos/{repo}").get("language")
         if language:
             languages[language] += 1
-    top = ", ".join(name.lower() for name, _ in languages.most_common(4)) or "-"
-    return (
-        f"{opened} prs opened · {merged} merged · {len(repos)} repos in 90 days\n"
-        f"{top}"
+    total = sum(languages.values())
+    language_lines = [
+        f"{name.lower():<11}{bar(count, total)} {count}"
+        for name, count in languages.most_common(4)
+    ]
+
+    return "\n".join(
+        [
+            f"{opened} prs opened · {merged} merged · {len(repos)} repos in 90 days",
+            f"{'activity':<11}{sparkline(weekly)}  {sum(weekly)} contributions in {WEEKS} weeks",
+            f"{'uptime':<11}{uptime(today)} on github",
+            "",
+            *language_lines,
+        ]
     )
 
 
@@ -179,7 +251,7 @@ def render(today):
         [
             section("now", now_line(prs)),
             section("pull requests", "\n".join(pr_lines(prs[:PR_LIMIT]))),
-            section("this month", stats_line(today)),
+            section("stats", stats_line(today)),
             section("activity", "\n".join(activity_lines())),
         ]
     )
