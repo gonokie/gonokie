@@ -33,7 +33,12 @@ API = "https://api.github.com"
 PR_LIMIT = 6
 ACTIVITY_LIMIT = 6
 TITLE_WIDTH = 44
-RULE_WIDTH = 72
+RULE_WIDTH = 82
+INDENT = "  "
+# The connect badges, kept here so the whole panel is drawn to one width.
+CONNECT = (
+    '<a href="https://gonokie.dev"><img src="https://img.shields.io/badge/website-gonokie.dev-b4befe?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=googlechrome" alt="website: gonokie.dev"></a> <a href="https://www.linkedin.com/in/gonokie"><img src="https://img.shields.io/badge/linkedin-gonokie-89b4fa?style=for-the-badge&labelColor=383e60&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2NkZDZmNCIvPjxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMyIgaGVpZ2h0PSI4IiBmaWxsPSIjMzgzZTYwIi8%2BPGNpcmNsZSBjeD0iNy41IiBjeT0iNi44IiByPSIxLjgiIGZpbGw9IiMzODNlNjAiLz48cGF0aCBkPSJNMTEgMTBoM3YxLjNjLjYtMSAxLjctMS42IDMtMS42IDIuMiAwIDMgMS40IDMgMy44VjE4aC0zdi00LjZjMC0xLjEtLjMtMS44LTEuMy0xLjhzLTEuNy44LTEuNyAxLjlWMThoLTN6IiBmaWxsPSIjMzgzZTYwIi8%2BPC9zdmc%2B" alt="linkedin: gonokie"></a> <a href="mailto:punith.p@icloud.com"><img src="https://img.shields.io/badge/email-say%20hi-f5c2e7?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=icloud" alt="email"></a>'
+)
 
 
 def get(path, **params):
@@ -130,6 +135,12 @@ def pr_lines(prs):
     ]
 
 
+def pr_summary(prs):
+    counts = Counter(pr_state(item) for item in prs)
+    order = ["open", "draft", "merged", "closed"]
+    return " · ".join(f"{counts[state]} {state}" for state in order if counts[state])
+
+
 def now_line(prs):
     open_prs = [item for item in prs if item["state"] == "open"]
     if not open_prs:
@@ -221,18 +232,37 @@ def activity_lines():
     return lines or ["no recent public activity"]
 
 
-def section(title, body):
-    """A section label drawn as a rule, followed by its lines."""
-    return f"<b>── {title} </b>{'─' * (RULE_WIDTH - len(title) - 4)}\n{body}"
+def rule(left="", right=""):
+    """A full-width rule with an optional bold label on the left and a note on the right.
+
+    Every rule is RULE_WIDTH characters wide, so the panel's right edge lines up.
+    """
+    head = f"── {left} " if left else ""
+    tail = f" {right} ──" if right else ""
+    fill = "─" * (RULE_WIDTH - len(head) - len(tail))
+    return (f"<b>{head}</b>" if head else "") + fill + tail
+
+
+def section(number, title, body, note=""):
+    """A numbered section: its rule, a blank line, then its lines indented."""
+    lines = "\n".join(INDENT + line for line in body)
+    return f"{rule(f'{number:02} {title}', note)}\n\n{lines}"
 
 
 def render():
     prs = search_prs("", per_page=30)["items"]
-    return "\n\n".join(
+    shown = prs[:PR_LIMIT]
+    open_prs = [item for item in prs if item["state"] == "open"]
+    latest_note = ""
+    if open_prs:
+        newest = max(open_prs, key=lambda item: item["created_at"])
+        latest_note = f"opened {newest['created_at'][5:10]}"
+    return "\n\n\n".join(
         [
-            section("now", now_line(prs)),
-            section("pull requests", "\n".join(pr_lines(prs[:PR_LIMIT]))),
-            section("activity", "\n".join(activity_lines())),
+            section(1, "latest", [now_line(prs)], latest_note),
+            section(2, "pull requests", pr_lines(shown), pr_summary(shown)),
+            section(3, "recent activity", activity_lines(), "public events"),
+            section(4, "connect", [CONNECT], "say hi"),
         ]
     )
 
@@ -262,12 +292,13 @@ def main():
         raise SystemExit(f"{README} is missing the {START} / {END} markers")
 
     rendered = render()
-    current = re.sub(r"\n\nupdated .*? utc$", "", match.group(1))
+    current = re.sub(r"\n\n[^\n]* updated .*? utc ──$", "", match.group(1))
     if rendered == current:
         print("no changes")
         return
 
-    updated = f"{START}\n{rendered}\n\nupdated {now:%Y-%m-%d %H:%M} utc\n{END}"
+    footer = rule(right=f"updated {now:%Y-%m-%d %H:%M} utc")
+    updated = f"{START}\n{rendered}\n\n{footer}\n{END}"
     readme = readme[: match.start()] + updated + readme[match.end() :]
     with open(README, "w", encoding="utf-8") as file:
         file.write(readme)

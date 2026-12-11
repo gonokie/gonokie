@@ -10,8 +10,8 @@ play once on load, except the cursor, and are switched off for reduced motion.
 from html import escape
 
 WIDTH = 860
-PAD = 28
-LINE = 26
+PAD = 26
+LINE = 23
 FONT = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
 
 # Colours sampled from the profile picture: its background is Catppuccin Mocha's
@@ -40,9 +40,9 @@ LANGUAGE_RAMP = ["lavender", "blue", "mauve", "pink", "periwinkle", "rosewater"]
 STYLE = """
 .bg { fill: BASE; stroke: FRAME; }
 .bar-bg { fill: TRACK; }
-text { font-family: FONT; font-size: 15px; fill: TEXT; }
-.title { font-size: 13px; fill: MUTED; }
-.name { font-size: 44px; font-weight: 800; letter-spacing: 2px; fill: url(#grad); }
+text { font-family: FONT; font-size: 13.5px; fill: TEXT; }
+.title { font-size: 12px; fill: MUTED; }
+.name { font-size: 38px; font-weight: 800; letter-spacing: 2px; fill: url(#grad); }
 .prompt { fill: PINK; font-weight: 700; }
 .strong { fill: SKIN; font-weight: 700; }
 .muted { fill: MUTED; }
@@ -102,19 +102,19 @@ def render_card(stats, bio):
 
     # Window chrome: traffic lights and a title.
     for i, color in enumerate(("#f38ba8", "#f9e2af", "#a6e3a1")):
-        add(f'<circle cx="{PAD + i * 20}" cy="22" r="6" fill="{color}"/>')
-    add(f'<text x="{WIDTH / 2}" y="27" text-anchor="middle" class="title">{escape(bio["user"])}@github: ~</text>')
-    add(f'<line x1="1" y1="44" x2="{WIDTH - 1}" y2="44" stroke="{PALETTE["frame"]}"/>')
+        add(f'<circle cx="{PAD + i * 18}" cy="20" r="5.5" fill="{color}"/>')
+    add(f'<text x="{WIDTH / 2}" y="24" text-anchor="middle" class="title">{escape(bio["user"])}@github: ~</text>')
+    add(f'<line x1="1" y1="40" x2="{WIDTH - 1}" y2="40" stroke="{PALETTE["frame"]}"/>')
 
-    card.y = 104
+    card.y = 92
     card.text(PAD, [("name", bio["user"])])
-    card.y += 40
+    card.y += 34
     card.text(PAD, [("prompt", "❯ "), ("strong", bio["name"]), ("muted", f"  ·  {bio['role']}")])
     card.y += LINE
     card.text(PAD, [("prompt", "❯ "), ("accent", bio["focus"])])
 
     # Numbers.
-    card.y += LINE + 18
+    card.y += LINE + 14
     card.text(
         PAD,
         [
@@ -128,12 +128,12 @@ def render_card(stats, bio):
     card.text(PAD, [("label", "uptime          "), ("n4", stats["uptime"]), ("muted", " on github")])
 
     # Weekly activity as growing columns, which stand taller than a line of text.
-    card.y += LINE + 20
+    card.y += LINE + 16
     card.text(PAD, [("label", "activity")])
     weekly = stats["weekly"]
     peak = max(weekly, default=0) or 1
-    column, gap, height = 18, 6, 30
-    left = PAD + 144
+    column, gap, height = 16, 5, 26
+    left = PAD + 130
     for i, count in enumerate(weekly):
         h = max(2, round(count / peak * height))
         x = left + i * (column + gap)
@@ -147,28 +147,28 @@ def render_card(stats, bio):
     card.text(total_x, [("n2", str(sum(weekly))), ("muted", f" contributions · {len(weekly)} weeks")])
 
     # Languages as coloured bars.
-    card.y += LINE + 12
+    card.y += LINE + 10
     languages = stats["languages"]
     total = sum(count for _, count in languages) or 1
-    bar_width = 420
+    bar_width = 460
     for index, (name, count) in enumerate(languages):
         color = PALETTE[LANGUAGE_RAMP[index % len(LANGUAGE_RAMP)]]
         card.text(PAD, [("label", name)])
-        x = PAD + 144
-        add(f'<rect x="{x}" y="{card.y - 11}" width="{bar_width}" height="12" rx="6" class="bar-bg"/>')
+        x = PAD + 130
+        add(f'<rect x="{x}" y="{card.y - 10}" width="{bar_width}" height="10" rx="5" class="bar-bg"/>')
         add(
-            f'<rect x="{x}" y="{card.y - 11}" width="{round(count / total * bar_width)}" height="12" rx="6" '
+            f'<rect x="{x}" y="{card.y - 10}" width="{round(count / total * bar_width)}" height="10" rx="5" '
             f'fill="{color}" class="grow-x" style="{card.next_delay(0.1)}"/>'
         )
         card.text(x + bar_width + 14, [("muted", f"{count} repo" + ("" if count == 1 else "s"))])
         card.y += LINE
 
     # A prompt waiting for input.
-    card.y += 6
+    card.y += 4
     card.text(PAD, [("prompt", "❯ ")])
-    add(f'<rect x="{PAD + 20}" y="{card.y - 14}" width="9" height="18" class="cursor"/>')
+    add(f'<rect x="{PAD + 18}" y="{card.y - 13}" width="8" height="16" class="cursor"/>')
 
-    height = card.y + 28
+    height = card.y + 24
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{WIDTH}" height="{height}" viewBox="0 0 {WIDTH} {height}" role="img" aria-label="{escape(bio['name'])} · {escape(bio['role'])}">
 <defs>
 <linearGradient id="grad" x1="0" x2="1" y1="0" y2="0">

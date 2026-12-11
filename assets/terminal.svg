@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="462" viewBox="0 0 860 462" role="img" aria-label="punith reddy · research engineer · dublin">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="401" viewBox="0 0 860 401" role="img" aria-label="punith reddy · research engineer · dublin">
 <defs>
 <linearGradient id="grad" x1="0" x2="1" y1="0" y2="0">
 <stop offset="0" stop-color="#9aa3d6"/><stop offset="0.5" stop-color="#b4befe"/><stop offset="1" stop-color="#f5c2e7"/>
@@ -10,9 +10,9 @@
 <style>
 .bg { fill: #1e1e2e; stroke: #383e60; }
 .bar-bg { fill: #2a2c44; }
-text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; fill: #cdd6f4; }
-.title { font-size: 13px; fill: #7f849c; }
-.name { font-size: 44px; font-weight: 800; letter-spacing: 2px; fill: url(#grad); }
+text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13.5px; fill: #cdd6f4; }
+.title { font-size: 12px; fill: #7f849c; }
+.name { font-size: 38px; font-weight: 800; letter-spacing: 2px; fill: url(#grad); }
 .prompt { fill: #f5c2e7; font-weight: 700; }
 .strong { fill: #d3d5dc; font-weight: 700; }
 .muted { fill: #7f849c; }
@@ -37,59 +37,59 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
   .cursor { animation: none; }
 }
 </style>
-<rect x="0.5" y="0.5" width="859" height="461" rx="12" class="bg"/>
-<circle cx="28" cy="22" r="6" fill="#f38ba8"/>
-<circle cx="48" cy="22" r="6" fill="#f9e2af"/>
-<circle cx="68" cy="22" r="6" fill="#a6e3a1"/>
-<text x="430.0" y="27" text-anchor="middle" class="title">gonokie@github: ~</text>
-<line x1="1" y1="44" x2="859" y2="44" stroke="#383e60"/>
-<text x="28" y="104" class="reveal " style="animation-delay:0.20s" xml:space="preserve"><tspan class="name">gonokie</tspan></text>
-<text x="28" y="144" class="reveal " style="animation-delay:0.32s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="strong">punith reddy</tspan><tspan class="muted">  ·  research engineer · dublin</tspan></text>
-<text x="28" y="170" class="reveal " style="animation-delay:0.44s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="accent">systems · ai tooling · open-source infrastructure</tspan></text>
-<text x="28" y="214" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">13</tspan><tspan class="muted"> repos in 90 days</tspan></text>
-<text x="28" y="240" class="reveal " style="animation-delay:0.68s" xml:space="preserve"><tspan class="label">uptime          </tspan><tspan class="n4">5y 3m</tspan><tspan class="muted"> on github</tspan></text>
-<text x="28" y="286" class="reveal " style="animation-delay:0.80s" xml:space="preserve"><tspan class="label">activity</tspan></text>
-<rect x="172" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="172" y="288" width="18" height="2" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:0.92s"/>
-<rect x="196" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="196" y="281" width="18" height="9" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:0.97s"/>
-<rect x="220" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="220" y="276" width="18" height="14" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.02s"/>
-<rect x="244" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="244" y="287" width="18" height="3" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.07s"/>
-<rect x="268" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="268" y="277" width="18" height="13" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.12s"/>
-<rect x="292" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="292" y="266" width="18" height="24" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.17s"/>
-<rect x="316" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="316" y="260" width="18" height="30" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.22s"/>
-<rect x="340" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="340" y="278" width="18" height="12" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.27s"/>
-<rect x="364" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="364" y="287" width="18" height="3" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.32s"/>
-<rect x="388" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="388" y="284" width="18" height="6" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.37s"/>
-<rect x="412" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="412" y="284" width="18" height="6" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.42s"/>
-<rect x="436" y="260" width="18" height="30" rx="3" class="bar-bg"/>
-<rect x="436" y="263" width="18" height="27" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.47s"/>
-<text x="470" y="286" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">348</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
-<text x="28" y="324" class="reveal " style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">rust</tspan></text>
-<rect x="172" y="313" width="420" height="12" rx="6" class="bar-bg"/>
-<rect x="172" y="313" width="194" height="12" rx="6" fill="#b4befe" class="grow-x" style="animation-delay:1.46s"/>
-<text x="606" y="324" class="reveal " style="animation-delay:1.56s" xml:space="preserve"><tspan class="muted">6 repos</tspan></text>
-<text x="28" y="350" class="reveal " style="animation-delay:1.68s" xml:space="preserve"><tspan class="label">python</tspan></text>
-<rect x="172" y="339" width="420" height="12" rx="6" class="bar-bg"/>
-<rect x="172" y="339" width="97" height="12" rx="6" fill="#89b4fa" class="grow-x" style="animation-delay:1.80s"/>
-<text x="606" y="350" class="reveal " style="animation-delay:1.90s" xml:space="preserve"><tspan class="muted">3 repos</tspan></text>
-<text x="28" y="376" class="reveal " style="animation-delay:2.02s" xml:space="preserve"><tspan class="label">typescript</tspan></text>
-<rect x="172" y="365" width="420" height="12" rx="6" class="bar-bg"/>
-<rect x="172" y="365" width="65" height="12" rx="6" fill="#cba6f7" class="grow-x" style="animation-delay:2.14s"/>
-<text x="606" y="376" class="reveal " style="animation-delay:2.24s" xml:space="preserve"><tspan class="muted">2 repos</tspan></text>
-<text x="28" y="402" class="reveal " style="animation-delay:2.36s" xml:space="preserve"><tspan class="label">go</tspan></text>
-<rect x="172" y="391" width="420" height="12" rx="6" class="bar-bg"/>
-<rect x="172" y="391" width="65" height="12" rx="6" fill="#f5c2e7" class="grow-x" style="animation-delay:2.48s"/>
-<text x="606" y="402" class="reveal " style="animation-delay:2.58s" xml:space="preserve"><tspan class="muted">2 repos</tspan></text>
-<text x="28" y="434" class="reveal " style="animation-delay:2.70s" xml:space="preserve"><tspan class="prompt">❯ </tspan></text>
-<rect x="48" y="420" width="9" height="18" class="cursor"/>
+<rect x="0.5" y="0.5" width="859" height="400" rx="12" class="bg"/>
+<circle cx="26" cy="20" r="5.5" fill="#f38ba8"/>
+<circle cx="44" cy="20" r="5.5" fill="#f9e2af"/>
+<circle cx="62" cy="20" r="5.5" fill="#a6e3a1"/>
+<text x="430.0" y="24" text-anchor="middle" class="title">gonokie@github: ~</text>
+<line x1="1" y1="40" x2="859" y2="40" stroke="#383e60"/>
+<text x="26" y="92" class="reveal " style="animation-delay:0.20s" xml:space="preserve"><tspan class="name">gonokie</tspan></text>
+<text x="26" y="126" class="reveal " style="animation-delay:0.32s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="strong">punith reddy</tspan><tspan class="muted">  ·  research engineer · dublin</tspan></text>
+<text x="26" y="149" class="reveal " style="animation-delay:0.44s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="accent">systems · ai tooling · open-source infrastructure</tspan></text>
+<text x="26" y="186" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">14</tspan><tspan class="muted"> repos in 90 days</tspan></text>
+<text x="26" y="209" class="reveal " style="animation-delay:0.68s" xml:space="preserve"><tspan class="label">uptime          </tspan><tspan class="n4">5y 3m</tspan><tspan class="muted"> on github</tspan></text>
+<text x="26" y="248" class="reveal " style="animation-delay:0.80s" xml:space="preserve"><tspan class="label">activity</tspan></text>
+<rect x="156" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="156" y="250" width="16" height="2" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:0.92s"/>
+<rect x="177" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="177" y="244" width="16" height="8" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:0.97s"/>
+<rect x="198" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="198" y="240" width="16" height="12" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.02s"/>
+<rect x="219" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="219" y="249" width="16" height="3" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.07s"/>
+<rect x="240" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="240" y="240" width="16" height="12" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.12s"/>
+<rect x="261" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="261" y="232" width="16" height="20" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.17s"/>
+<rect x="282" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="282" y="226" width="16" height="26" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.22s"/>
+<rect x="303" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="303" y="242" width="16" height="10" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.27s"/>
+<rect x="324" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="324" y="249" width="16" height="3" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.32s"/>
+<rect x="345" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="345" y="247" width="16" height="5" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.37s"/>
+<rect x="366" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="366" y="247" width="16" height="5" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.42s"/>
+<rect x="387" y="226" width="16" height="26" rx="3" class="bar-bg"/>
+<rect x="387" y="228" width="16" height="24" rx="3" fill="url(#spark)" class="grow-y" style="animation-delay:1.47s"/>
+<text x="418" y="248" class="reveal " style="animation-delay:1.22s" xml:space="preserve"><tspan class="n2">350</tspan><tspan class="muted"> contributions · 12 weeks</tspan></text>
+<text x="26" y="281" class="reveal " style="animation-delay:1.34s" xml:space="preserve"><tspan class="label">rust</tspan></text>
+<rect x="156" y="271" width="460" height="10" rx="5" class="bar-bg"/>
+<rect x="156" y="271" width="212" height="10" rx="5" fill="#b4befe" class="grow-x" style="animation-delay:1.46s"/>
+<text x="630" y="281" class="reveal " style="animation-delay:1.56s" xml:space="preserve"><tspan class="muted">6 repos</tspan></text>
+<text x="26" y="304" class="reveal " style="animation-delay:1.68s" xml:space="preserve"><tspan class="label">python</tspan></text>
+<rect x="156" y="294" width="460" height="10" rx="5" class="bar-bg"/>
+<rect x="156" y="294" width="106" height="10" rx="5" fill="#89b4fa" class="grow-x" style="animation-delay:1.80s"/>
+<text x="630" y="304" class="reveal " style="animation-delay:1.90s" xml:space="preserve"><tspan class="muted">3 repos</tspan></text>
+<text x="26" y="327" class="reveal " style="animation-delay:2.02s" xml:space="preserve"><tspan class="label">typescript</tspan></text>
+<rect x="156" y="317" width="460" height="10" rx="5" class="bar-bg"/>
+<rect x="156" y="317" width="71" height="10" rx="5" fill="#cba6f7" class="grow-x" style="animation-delay:2.14s"/>
+<text x="630" y="327" class="reveal " style="animation-delay:2.24s" xml:space="preserve"><tspan class="muted">2 repos</tspan></text>
+<text x="26" y="350" class="reveal " style="animation-delay:2.36s" xml:space="preserve"><tspan class="label">go</tspan></text>
+<rect x="156" y="340" width="460" height="10" rx="5" class="bar-bg"/>
+<rect x="156" y="340" width="71" height="10" rx="5" fill="#f5c2e7" class="grow-x" style="animation-delay:2.48s"/>
+<text x="630" y="350" class="reveal " style="animation-delay:2.58s" xml:space="preserve"><tspan class="muted">2 repos</tspan></text>
+<text x="26" y="377" class="reveal " style="animation-delay:2.70s" xml:space="preserve"><tspan class="prompt">❯ </tspan></text>
+<rect x="44" y="364" width="8" height="16" class="cursor"/>
 </svg>
