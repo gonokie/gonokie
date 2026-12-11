@@ -30,6 +30,9 @@ START = "<!-- live:start -->"
 END = "<!-- live:end -->"
 API = "https://api.github.com"
 
+BOT_REPO = "gonokie/gonokiebot"
+STATE = re.compile(r"<!-- gonokie-bot-state (.*?) -->", re.DOTALL)
+BAR_WIDTH = 15
 PR_LIMIT = 6
 ACTIVITY_LIMIT = 6
 TITLE_WIDTH = 44
@@ -232,6 +235,32 @@ def activity_lines():
     return lines or ["no recent public activity"]
 
 
+def bot_summary():
+    """The counts from the bot's dashboard issue, as (summary, url), or None if it can't be read."""
+    try:
+        issues = get(f"/repos/{BOT_REPO}/issues", labels="dashboard", state="open")
+        match = STATE.search(issues[0]["body"] or "") if issues else None
+        summary = json.loads(match.group(1))["summary"] if match else None
+    except (OSError, ValueError, KeyError):
+        return None
+    return (summary, issues[0]["html_url"]) if summary else None
+
+
+def bot_lines(summary, url):
+    healthy, repos = summary["healthy"], summary["repos"]
+    filled = round(BAR_WIDTH * healthy / repos) if repos else 0
+    bar = "█" * filled + "░" * (BAR_WIDTH - filled)
+    drafts = f" · {summary['drafts']} draft" if summary["drafts"] else ""
+    flagged = summary["needs_you"]
+    return [
+        f"{'open prs':<12} {summary['open_prs']} upstream{drafts}",
+        f"{'repos':<12} {bar}  {healthy} of {repos} healthy",
+        f"{'on my list':<12} " + (f"{flagged} item{'s' * (flagged != 1)} flagged" if flagged else "all clear"),
+        "",
+        f"{link(url, 'open the dashboard →')}",
+    ]
+
+
 def rule(left="", right=""):
     """A full-width rule with an optional bold label on the left and a note on the right.
 
@@ -257,14 +286,16 @@ def render():
     if open_prs:
         newest = max(open_prs, key=lambda item: item["created_at"])
         latest_note = f"opened {newest['created_at'][5:10]}"
-    return "\n\n\n".join(
-        [
-            section(1, "latest", [now_line(prs)], latest_note),
-            section(2, "pull requests", pr_lines(shown), pr_summary(shown)),
-            section(3, "recent activity", activity_lines(), "public events"),
-            section(4, "connect", [CONNECT], "say hi"),
-        ]
-    )
+    sections = [
+        section(1, "latest", [now_line(prs)], latest_note),
+        section(2, "pull requests", pr_lines(shown), pr_summary(shown)),
+        section(3, "recent activity", activity_lines(), "public events"),
+    ]
+    bot = bot_summary()
+    if bot:
+        sections.append(section(len(sections) + 1, "bot", bot_lines(*bot), "via gonokiebot"))
+    sections.append(section(len(sections) + 1, "connect", [CONNECT], "say hi"))
+    return "\n\n\n".join(sections)
 
 
 def write_card(today):
