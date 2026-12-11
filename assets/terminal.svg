@@ -46,7 +46,7 @@ text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'L
 <text x="28" y="104" class="reveal " style="animation-delay:0.20s" xml:space="preserve"><tspan class="name">gonokie</tspan></text>
 <text x="28" y="144" class="reveal " style="animation-delay:0.32s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="strong">punith reddy</tspan><tspan class="muted">  ·  research engineer · dublin</tspan></text>
 <text x="28" y="170" class="reveal " style="animation-delay:0.44s" xml:space="preserve"><tspan class="prompt">❯ </tspan><tspan class="accent">systems · ai tooling · open-source infrastructure</tspan></text>
-<text x="28" y="214" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">14</tspan><tspan class="muted"> repos in 90 days</tspan></text>
+<text x="28" y="214" class="reveal " style="animation-delay:0.56s" xml:space="preserve"><tspan class="label">prs this month  </tspan><tspan class="n1">28</tspan><tspan class="muted"> opened   </tspan><tspan class="n2">3</tspan><tspan class="muted"> merged   </tspan><tspan class="n3">13</tspan><tspan class="muted"> repos in 90 days</tspan></text>
 <text x="28" y="240" class="reveal " style="animation-delay:0.68s" xml:space="preserve"><tspan class="label">uptime          </tspan><tspan class="n4">5y 3m</tspan><tspan class="muted"> on github</tspan></text>
 <text x="28" y="286" class="reveal " style="animation-delay:0.80s" xml:space="preserve"><tspan class="label">activity</tspan></text>
 <rect x="172" y="260" width="18" height="30" rx="3" class="bar-bg"/>
