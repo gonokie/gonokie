@@ -29,4 +29,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898276+github-actions[bot]@users.noreply.github.com"
           git commit -am "chore: update live README"
+          # Another run may have pushed since this one checked out. This run's
+          # output is the newest, so it wins any overlap in the generated files.
+          git pull --rebase -X theirs
           git push
