@@ -196,14 +196,19 @@ def describe(event):
     """Summarise a public event as an (action, target) pair, or None to skip it.
 
     Event payloads are trimmed: pull requests carry only their number, and pushes
-    carry no commit list, so links are rebuilt from the repository and number.
+    carry no commit list, so links are rebuilt from the repository, the number and
+    the pushed head commit.
     """
     payload = event["payload"]
     kind = event["type"]
     repo = event["repo"]["name"]
     if kind == "PushEvent":
         branch = payload.get("ref", "").removeprefix("refs/heads/")
-        return "pushed", html.escape(f"{repo}:{shorten(branch, 30)}")
+        text = f"{repo}:{shorten(branch, 30)}"
+        head = payload.get("head")
+        if not head:
+            return "pushed", html.escape(text)
+        return "pushed", link(f"https://github.com/{repo}/commit/{head}", text)
     if kind == "PullRequestEvent":
         number = payload["number"]
         action = payload["action"]
@@ -227,11 +232,19 @@ def describe(event):
 
 
 def activity_lines():
+    # The events feed is not strictly newest first: late events arrive out of order.
+    events = sorted(
+        (
+            event
+            for event in get(f"/users/{USER}/events/public", per_page=60)
+            if event["repo"]["name"] != f"{USER}/{USER}"
+        ),
+        key=lambda event: event["created_at"],
+        reverse=True,
+    )
     lines = []
     seen = set()
-    for event in get(f"/users/{USER}/events/public", per_page=60):
-        if event["repo"]["name"] == f"{USER}/{USER}":
-            continue
+    for event in events:
         described = describe(event)
         if described is None or described in seen:
             continue
