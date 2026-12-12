@@ -19,12 +19,12 @@
 
 <b>── 03 recent activity </b>─────────────────────────────────────────── public events ──
 
-  12-11 22:47  pushed        gonokie/gonokiebot:main
   12-12 09:42  opened pr     <a href="https://github.com/jundot/omlx/pull/6368">jundot/omlx#6368</a>
-  12-11 22:31  pushed        gonokie/gpui:gpui-clamp-scroll-offset-on-w…
   12-12 08:42  commented     <a href="https://github.com/jundot/omlx/pull/6339">jundot/omlx#6339</a>
-  12-11 11:10  pushed        gonokie/omlx:fix/thinking-budget-whitespac…
-  12-11 07:26  pushed        gonokie/opencode:shell-env-assignments
+  12-11 23:29  opened pr     <a href="https://github.com/weave-os/router/pull/3225">weave-os/router#3225</a>
+  12-11 22:47  pushed        <a href="https://github.com/gonokie/gonokiebot/commit/80a9c846a2cf189f2ef21b8e74d304a51fee8473">gonokie/gonokiebot:main</a>
+  12-11 22:31  pushed        <a href="https://github.com/gonokie/gpui/commit/1028bb33d86601f7098c6a95488ce96c7ae6a360">gonokie/gpui:gpui-clamp-scroll-offset-on-w…</a>
+  12-11 22:28  pushed        <a href="https://github.com/gonokie/gonokiebot/commit/663a4ed89eeaa1fa3397eae91c84418fc7bb5574">gonokie/gonokiebot:main</a>
 
 
 <b>── 04 bot </b>────────────────────────────────────────────────────── via gonokiebot ──
@@ -40,6 +40,6 @@
 
   <a href="https://gonokie.dev"><img src="https://img.shields.io/badge/website-gonokie.dev-b4befe?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=googlechrome" alt="website: gonokie.dev"></a> <a href="https://www.linkedin.com/in/gonokie"><img src="https://img.shields.io/badge/linkedin-gonokie-89b4fa?style=for-the-badge&labelColor=383e60&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2NkZDZmNCIvPjxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMyIgaGVpZ2h0PSI4IiBmaWxsPSIjMzgzZTYwIi8%2BPGNpcmNsZSBjeD0iNy41IiBjeT0iNi44IiByPSIxLjgiIGZpbGw9IiMzODNlNjAiLz48cGF0aCBkPSJNMTEgMTBoM3YxLjNjLjYtMSAxLjctMS42IDMtMS42IDIuMiAwIDMgMS40IDMgMy44VjE4aC0zdi00LjZjMC0xLjEtLjMtMS44LTEuMy0xLjhzLTEuNy44LTEuNyAxLjlWMThoLTN6IiBmaWxsPSIjMzgzZTYwIi8%2BPC9zdmc%2B" alt="linkedin: gonokie"></a> <a href="mailto:punith.p@icloud.com"><img src="https://img.shields.io/badge/email-say%20hi-f5c2e7?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=icloud" alt="email"></a>
 
-────────────────────────────────────────────────── updated 2026-12-12 10:30 utc ──
+────────────────────────────────────────────────── updated 2026-12-12 10:33 utc ──
 <!-- live:end -->
 </pre>
