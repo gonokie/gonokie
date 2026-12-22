@@ -24,7 +24,7 @@
   12-21 09:58  opened pr     <a href="https://github.com/gonokie/budwood/pull/236">gonokie/budwood#236</a>
   12-21 09:39  closed issue  <a href="https://github.com/gonokie/budwood/issues/234">gonokie/budwood#234</a>
   12-21 09:39  merged pr     <a href="https://github.com/gonokie/budwood/pull/235">gonokie/budwood#235</a>
-  12-20 09:10  pushed        <a href="https://github.com/gonokie/omlx/commit/6bc537547b6bb8f418008580b4b1aac41b408f98">gonokie/omlx:fix/memory-requeue-serial-rel…</a>
+  12-20 12:34  pushed        <a href="https://github.com/gonokie/budwood/commit/dc5bc33eecbe1a704f79e564d0aac3ea9f54c1a7">gonokie/budwood:guest-xattrs</a>
 
 
 <b>── 04 bot </b>────────────────────────────────────────────────────── via gonokiebot ──
@@ -40,6 +40,6 @@
 
   <a href="https://gonokie.dev"><img src="https://img.shields.io/badge/website-gonokie.dev-b4befe?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=googlechrome" alt="website: gonokie.dev"></a> <a href="https://www.linkedin.com/in/gonokie"><img src="https://img.shields.io/badge/linkedin-gonokie-89b4fa?style=for-the-badge&labelColor=383e60&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2NkZDZmNCIvPjxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMyIgaGVpZ2h0PSI4IiBmaWxsPSIjMzgzZTYwIi8%2BPGNpcmNsZSBjeD0iNy41IiBjeT0iNi44IiByPSIxLjgiIGZpbGw9IiMzODNlNjAiLz48cGF0aCBkPSJNMTEgMTBoM3YxLjNjLjYtMSAxLjctMS42IDMtMS42IDIuMiAwIDMgMS40IDMgMy44VjE4aC0zdi00LjZjMC0xLjEtLjMtMS44LTEuMy0xLjhzLTEuNy44LTEuNyAxLjlWMThoLTN6IiBmaWxsPSIjMzgzZTYwIi8%2BPC9zdmc%2B" alt="linkedin: gonokie"></a> <a href="mailto:punith.p@icloud.com"><img src="https://img.shields.io/badge/email-say%20hi-f5c2e7?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=icloud" alt="email"></a>
 
-────────────────────────────────────────────────── updated 2026-12-21 18:15 utc ──
+────────────────────────────────────────────────── updated 2026-12-22 00:27 utc ──
 <!-- live:end -->
 </pre>
