@@ -19,12 +19,12 @@
 
 <b>── 03 recent activity </b>─────────────────────────────────────────── public events ──
 
-  12-25 12:21  merged pr     <a href="https://github.com/gonokie/budwood/pull/420">gonokie/budwood#420</a>
-  12-25 12:20  merged pr     <a href="https://github.com/gonokie/budwood/pull/419">gonokie/budwood#419</a>
-  12-25 12:19  opened issue  <a href="https://github.com/gonokie/budwood/issues/421">gonokie/budwood#421</a>
-  12-25 12:16  opened pr     <a href="https://github.com/gonokie/budwood/pull/420">gonokie/budwood#420</a>
-  12-25 12:05  opened pr     <a href="https://github.com/gonokie/budwood/pull/419">gonokie/budwood#419</a>
-  12-25 11:58  merged pr     <a href="https://github.com/gonokie/budwood/pull/418">gonokie/budwood#418</a>
+  12-25 16:25  opened issue  <a href="https://github.com/gonokie/budwood/issues/436">gonokie/budwood#436</a>
+  12-25 15:54  closed issue  <a href="https://github.com/gonokie/budwood/issues/428">gonokie/budwood#428</a>
+  12-25 15:54  merged pr     <a href="https://github.com/gonokie/budwood/pull/435">gonokie/budwood#435</a>
+  12-25 15:36  opened pr     <a href="https://github.com/gonokie/budwood/pull/435">gonokie/budwood#435</a>
+  12-25 15:36  closed issue  <a href="https://github.com/gonokie/budwood/issues/433">gonokie/budwood#433</a>
+  12-25 15:36  merged pr     <a href="https://github.com/gonokie/budwood/pull/434">gonokie/budwood#434</a>
 
 
 <b>── 04 bot </b>────────────────────────────────────────────────────── via gonokiebot ──
@@ -40,6 +40,6 @@
 
   <a href="https://gonokie.dev"><img src="https://img.shields.io/badge/website-gonokie.dev-b4befe?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=googlechrome" alt="website: gonokie.dev"></a> <a href="https://www.linkedin.com/in/gonokie"><img src="https://img.shields.io/badge/linkedin-gonokie-89b4fa?style=for-the-badge&labelColor=383e60&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2NkZDZmNCIvPjxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMyIgaGVpZ2h0PSI4IiBmaWxsPSIjMzgzZTYwIi8%2BPGNpcmNsZSBjeD0iNy41IiBjeT0iNi44IiByPSIxLjgiIGZpbGw9IiMzODNlNjAiLz48cGF0aCBkPSJNMTEgMTBoM3YxLjNjLjYtMSAxLjctMS42IDMtMS42IDIuMiAwIDMgMS40IDMgMy44VjE4aC0zdi00LjZjMC0xLjEtLjMtMS44LTEuMy0xLjhzLTEuNy44LTEuNyAxLjlWMThoLTN6IiBmaWxsPSIjMzgzZTYwIi8%2BPC9zdmc%2B" alt="linkedin: gonokie"></a> <a href="mailto:punith.p@icloud.com"><img src="https://img.shields.io/badge/email-say%20hi-f5c2e7?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=icloud" alt="email"></a>
 
-────────────────────────────────────────────────── updated 2026-12-25 12:41 utc ──
+────────────────────────────────────────────────── updated 2026-12-25 16:30 utc ──
 <!-- live:end -->
 </pre>
