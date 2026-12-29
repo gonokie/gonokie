@@ -19,19 +19,19 @@
 
 <b>── 03 recent activity </b>─────────────────────────────────────────── public events ──
 
-  12-29 00:31  opened pr     <a href="https://github.com/gonokie/budwood/pull/577">gonokie/budwood#577</a>
-  12-29 00:09  opened issue  <a href="https://github.com/gonokie/budwood/issues/576">gonokie/budwood#576</a>
-  12-29 00:00  merged pr     <a href="https://github.com/gonokie/homebrew-tap/pull/2">gonokie/homebrew-tap#2</a>
-  12-29 00:00  opened pr     <a href="https://github.com/gonokie/homebrew-tap/pull/2">gonokie/homebrew-tap#2</a>
-  12-28 23:54  merged pr     <a href="https://github.com/gonokie/budwood/pull/575">gonokie/budwood#575</a>
-  12-28 23:30  opened pr     <a href="https://github.com/gonokie/budwood/pull/575">gonokie/budwood#575</a>
+  12-29 09:48  opened pr     <a href="https://github.com/gonokie/budwood/pull/613">gonokie/budwood#613</a>
+  12-29 09:43  opened pr     <a href="https://github.com/gonokie/budwood/pull/612">gonokie/budwood#612</a>
+  12-29 09:42  opened pr     <a href="https://github.com/gonokie/budwood/pull/611">gonokie/budwood#611</a>
+  12-29 09:38  opened pr     <a href="https://github.com/gonokie/budwood/pull/610">gonokie/budwood#610</a>
+  12-29 09:38  opened pr     <a href="https://github.com/gonokie/budwood/pull/609">gonokie/budwood#609</a>
+  12-29 09:31  closed issue  <a href="https://github.com/gonokie/budwood/issues/589">gonokie/budwood#589</a>
 
 
 <b>── 04 bot </b>────────────────────────────────────────────────────── via gonokiebot ──
 
   open prs     15 upstream
   repos        ██████████████░  20 of 22 healthy
-  on my list   39 items flagged
+  on my list   43 items flagged
   
   <a href="https://github.com/gonokie/gonokiebot/issues/2">open the dashboard →</a>
 
@@ -40,6 +40,6 @@
 
   <a href="https://gonokie.dev"><img src="https://img.shields.io/badge/website-gonokie.dev-b4befe?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=googlechrome" alt="website: gonokie.dev"></a> <a href="https://www.linkedin.com/in/gonokie"><img src="https://img.shields.io/badge/linkedin-gonokie-89b4fa?style=for-the-badge&labelColor=383e60&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iNCIgZmlsbD0iI2NkZDZmNCIvPjxyZWN0IHg9IjYiIHk9IjEwIiB3aWR0aD0iMyIgaGVpZ2h0PSI4IiBmaWxsPSIjMzgzZTYwIi8%2BPGNpcmNsZSBjeD0iNy41IiBjeT0iNi44IiByPSIxLjgiIGZpbGw9IiMzODNlNjAiLz48cGF0aCBkPSJNMTEgMTBoM3YxLjNjLjYtMSAxLjctMS42IDMtMS42IDIuMiAwIDMgMS40IDMgMy44VjE4aC0zdi00LjZjMC0xLjEtLjMtMS44LTEuMy0xLjhzLTEuNy44LTEuNyAxLjlWMThoLTN6IiBmaWxsPSIjMzgzZTYwIi8%2BPC9zdmc%2B" alt="linkedin: gonokie"></a> <a href="mailto:punith.p@icloud.com"><img src="https://img.shields.io/badge/email-say%20hi-f5c2e7?style=for-the-badge&labelColor=383e60&logoColor=cdd6f4&logo=icloud" alt="email"></a>
 
-────────────────────────────────────────────────── updated 2026-12-29 02:35 utc ──
+────────────────────────────────────────────────── updated 2026-12-29 09:57 utc ──
 <!-- live:end -->
 </pre>
