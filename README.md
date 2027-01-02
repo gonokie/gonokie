@@ -8,11 +8,12 @@
 
 <b>── stats </b>─────────────────────────────────────────────────────────── github ──
 
-  commits         557           past year
-  merged prs      438           all time
+  commits         1,112         past year
+  merged prs      471           all time
   total stars     15            10 public repos
   contributions   2,097         ▁▁▁▁▁▂▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▅█▅ (26w)
   streak          24 days       longest 24 days
+  uptime          5y 4m         since Sep 2021
 
 <b>── languages </b>───────────────────────────────────────────────── public repos ──
 
@@ -29,6 +30,6 @@
 
 <b>gonokie@github:~$</b> █
 
-────────────────────────────────────────────── updated 2027-01-02 10:09 UTC ──
+────────────────────────────────────────────── updated 2027-01-02 10:12 UTC ──
 <!-- live:end -->
 </pre>

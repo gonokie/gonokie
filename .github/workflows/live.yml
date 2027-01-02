@@ -2,11 +2,8 @@ name: Live README
 
 on:
   schedule:
-    # Off the top of the hour, when GitHub most often drops scheduled runs. The
-    # bot (gonokie/gonokiebot) also triggers a refresh every time its dashboard updates.
+    # Off the top of the hour, when GitHub most often drops scheduled runs.
     - cron: "13,43 * * * *"
-  repository_dispatch:
-    types: [refresh]
   push:
     branches: ["main"]
     paths: [".github/workflows/live.yml", "scripts/**"]

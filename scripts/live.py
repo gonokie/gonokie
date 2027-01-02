@@ -41,6 +41,7 @@ query($login: String!) {
     name
     login
     bio
+    createdAt
     repositories(
       first: 100
       ownerAffiliations: OWNER
@@ -169,7 +170,13 @@ def plural(count: int, word: str) -> str:
     return f"{count:,} {word}" + ("" if count == 1 else "s")
 
 
-def render(user: dict) -> str:
+def uptime(created_at: str, today: dt.date) -> tuple[str, str]:
+    created = dt.date.fromisoformat(created_at[:10])
+    months = max(0, (today.year - created.year) * 12 + today.month - created.month)
+    return f"{months // 12}y {months % 12}m", f"since {created:%b %Y}"
+
+
+def render(user: dict, today: dt.date) -> str:
     repos = user["repositories"]["nodes"]
     repo_count = user["repositories"]["totalCount"]
     stars = sum(repo["stargazerCount"] for repo in repos)
@@ -181,6 +188,7 @@ def render(user: dict) -> str:
     current_streak, longest_streak = compute_streaks(cal["weeks"])
     spark = sparkline(cal["weeks"])
     langs = language_shares(repos)
+    tenure, joined = uptime(user["createdAt"], today)
 
     name = (user.get("name") or USER).strip()
     bio = (user.get("bio") or "").strip()
@@ -204,6 +212,7 @@ def render(user: dict) -> str:
             f"  {'total stars':<16}{stars:<14,}{plural(repo_count, 'public repo')}",
             f"  {'contributions':<16}{contributions:<14,}{spark} ({SPARK_WEEKS}w)",
             f"  {'streak':<16}{plural(current_streak, 'day'):<14}longest {plural(longest_streak, 'day')}",
+            f"  {'uptime':<16}{tenure:<14}{joined}",
             "",
             rule("languages", "public repos"),
             "",
@@ -255,12 +264,12 @@ def main() -> None:
     head, gap, last = inner.rpartition("\n\n")
     current = head if gap and " updated " in last and last.endswith(" UTC ──") else inner
 
-    rendered = render(user)
+    now = dt.datetime.now(dt.timezone.utc)
+    rendered = render(user, now.date())
     if rendered == current:
         print("no changes")
         return
 
-    now = dt.datetime.now(dt.timezone.utc)
     footer = rule(right=f"updated {now:%Y-%m-%d %H:%M} UTC")
     replacement = f"{START}\n{rendered}\n\n{footer}\n{END}"
     updated = readme[:start_idx] + replacement + readme[end_idx + len(END) :]
