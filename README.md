@@ -1,32 +1,34 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/map-graph-light.svg" />
-  <img src="./assets/map-graph-dark.svg" width="100%" alt="A project map of Punith Reddy's public repositories" />
-</picture>
+<pre>
+<!-- live:start -->
+<b>gonokie@github:~$</b> whoami
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/map-legend-light.svg" />
-  <img src="./assets/map-legend-dark.svg" width="100%" alt="Languages on the project map" />
-</picture>
+  <b>Punith Reddy</b>
+  Research Engineer · Systems, AI tooling &amp; infrastructure
+  (Building Budwood and Linden)
 
-<a href="https://github.com/gonokie">GitHub</a> · <a href="https://gonokie.dev">Website</a> · <a href="https://www.linkedin.com/in/gonokie">LinkedIn</a> · <a href="mailto:punith.p@icloud.com">Email</a>
+<b>── stats </b>─────────────────────────────────────────────────────────── github ──
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/atlas-about-light.svg" />
-  <img src="./assets/atlas-about-dark.svg" width="100%" alt="About Punith Reddy: Research Engineer · Systems, AI tooling &amp; infrastructure" />
-</picture>
+  commits         1,110         past year
+  merged prs      470           all time
+  total stars     15            10 public repos
+  contributions   2,095         ▁▁▁▁▁▂▂▁▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▅█▅ (26w)
+  streak          24 days       longest 24 days
 
-### Up close
+<b>── languages </b>───────────────────────────────────────────────── public repos ──
 
-<!-- live:cards:start -->
-<a href="https://github.com/gonokie/budwood"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-budwood-light.svg" /><img src="./assets/card-budwood-dark.svg" width="49%" alt="budwood: Run Android&#x27;s Linux userspace on Apple Silicon Macs: one Hypervisor.framework VM per process, no guest kernel, Linux syscalls implemented in Rust" /></picture></a> <a href="https://github.com/gonokie/linden"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-linden-light.svg" /><img src="./assets/card-linden-dark.svg" width="49%" alt="linden: Free, open-source file organizer for macOS with on-device AI" /></picture></a>
-<a href="https://github.com/gonokie/derv"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/card-derv-light.svg" /><img src="./assets/card-derv-dark.svg" width="49%" alt="derv: A small, crash-safe key-value store in Rust" /></picture></a>
-<!-- live:cards:end -->
+  Rust            ████████████████████████░░░░░░   79.3%
+  Swift           ███░░░░░░░░░░░░░░░░░░░░░░░░░░░    9.3%
+  Python          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4.8%
+  C               █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.3%
+  Go              █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.4%
+  Solidity        █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.0%
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/atlas-log-light.svg" />
-  <img src="./assets/atlas-log-dark.svg" width="100%" alt="Last 26 weeks of GitHub contributions, active streak, and yearly total" />
-</picture>
+<b>── links </b>─────────────────────────────────────────────────────────── say hi ──
 
-<!-- live:footer:start -->
-<sub>Project Map · drawn live from my public repositories · updated 2027-01-02 09:43 UTC</sub>
-<!-- live:footer:end -->
+  <a href="https://gonokie.dev">gonokie.dev</a>  ·  <a href="https://www.linkedin.com/in/gonokie">linkedin</a>  ·  <a href="mailto:punith.p@icloud.com">email</a>
+
+<b>gonokie@github:~$</b> █
+
+────────────────────────────────────────────── updated 2027-01-02 10:05 UTC ──
+<!-- live:end -->
+</pre>
